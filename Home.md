@@ -1,21 +1,9 @@
 Welcome to the GOYA-WEBSITE-CLONE wiki!
 <br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ![WC1](https://user-images.githubusercontent.com/45035059/164991849-623248fc-e818-4046-8517-c322e9a9b71c.JPG)
+<br>
 ![WC2](https://user-images.githubusercontent.com/45035059/164991852-577c0194-a68b-4518-ae4f-165a2d0194db.JPG)
+<br>
 ![WC3](https://user-images.githubusercontent.com/45035059/164991853-ea8f0df8-57e5-4db1-bf1b-40d503d7f577.JPG)
 ![WC4](https://user-images.githubusercontent.com/45035059/164991855-1f058ab6-df50-414c-ad55-d5b01aee9305.JPG)
 ![WC5](https://user-images.githubusercontent.com/45035059/164991856-71518581-b2e0-48d6-b18f-1ca97e6a7bef.JPG)
