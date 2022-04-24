@@ -1,6 +1,18 @@
 Welcome to the GOYA-WEBSITE-CLONE wiki!
 <br>
-<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ![WC1](https://user-images.githubusercontent.com/45035059/164991849-623248fc-e818-4046-8517-c322e9a9b71c.JPG)
 ![WC2](https://user-images.githubusercontent.com/45035059/164991852-577c0194-a68b-4518-ae4f-165a2d0194db.JPG)
